@@ -1,0 +1,9 @@
+product,category,units,price,revenue
+Notebook,Stationery,10,60,600
+Pen,Stationery,20,15,300
+Python Basics,Books,5,350,1750
+Data Science,Books,8,500,4000
+SQL Guide,Books,4,300,1200
+Folder,Stationery,12,35,420
+AI Intro,Books,3,450,1350
+Eraser,Stationery,15,10,150
